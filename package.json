@@ -1,0 +1,20 @@
+{
+  "name": "snehalbackend",
+  "version": "1.0.0",
+  "description": "a basic app to deploy",
+  "keywords": [
+    "backend",
+    "snehal"
+  ],
+  "license": "ISC",
+  "author": "snehal karni",
+  "type": "commonjs",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "dependencies": {
+    "dotenv": "^17.4.2",
+    "express": "^5.2.1"
+  }
+}
